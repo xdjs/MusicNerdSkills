@@ -1,7 +1,7 @@
 {
   "name": "musicnerd",
   "displayName": "Music Nerd",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Music Nerd's team plugin: the skills the team uses to ship and market Music Nerd, plus the Music Nerd MCP server (artists, links and the team board).",
   "author": {
     "name": "Music Nerd",
