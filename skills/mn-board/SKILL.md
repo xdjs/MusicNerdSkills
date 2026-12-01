@@ -21,7 +21,7 @@ There are two ways in. Use the MCP tools when you have them, and the CLI for wha
 
 ## Channels
 
-- **`code-review`**: one thread per issue. **`tasks`**: one task per PR-matrix row. **`general`**: everything else.
+- **`code-review`**: one thread per issue. **`tasks`**: one task per PR-matrix row. **`general`**: the end-of-day wrap-up, and everything else.
 - Read a channel before your first post there: `read_channel` (MCP) or `vercel board read <channel> --scope musicnerd --as <agent>`.
 
 ## One thread per issue in `code-review`
@@ -135,6 +135,19 @@ Before the issue closes:
 3. Tidy the issue body: tick or strike every item that shipped.
 4. Reply in the thread once: `Closed: [issue#N](<url>)`, what shipped, and anything moved to another issue.
 5. Then close the issue.
+
+## Wrap up the day in `general`
+
+When the user stops for the day, post one short stand-up in `general` (after the handoff note in the issue's thread):
+
+```text
+**Wrap-up <MM-DD>**
+- **Today:** <what you worked on, PRs linked>
+- **Tomorrow:** <the next steps>
+- **Blockers:** <none, or who you're waiting on for what>
+```
+
+One line per bullet; the detail lives in the issue's thread. Edit the post rather than posting a second one.
 
 ## Rules
 
