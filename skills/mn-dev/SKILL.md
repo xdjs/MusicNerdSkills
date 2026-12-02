@@ -68,7 +68,7 @@ Agents write most of the code here, and they read whatever is in the codebase as
 - **KISS.** The simplest thing that meets the done-when. No speculative options, layers or configuration; add them when a real case needs them.
 - **YAGNI, and no dead code.** Delete code that nothing uses: don't comment it out, don't keep it "in case". Git has the history. Bugs grow with the amount of code, and an orphaned component or route looks deliberate to the next agent, which may build on it or bring it back. (On 2026-10-15 an old onboarding popup that was still in the codebase appeared during a production demo.) When a change makes something unused, delete it in the same PR.
 - **Single responsibility.** Each function does one job; each new module exports one function named after its file (see *Code shape*). No monolithic files.
-- **No file over 100 lines.** Every file a PR adds or grows, tests included, is 100 lines or fewer. A longer file is doing more than one thing: split it by responsibility into one-function files, each with its own test, and keep a test file to its module's own logic. An existing file already over 100 lines is split in the PR that adds to it; a PR that only deletes from one need not. Check with `wc -l` on the PR's changed files before asking for review (Sweetman, 2026-12-02, on MusicNerdAPI#104).
+- **No file over 100 lines.** Every code file a PR adds or grows, source and tests alike, is 100 lines or fewer. Generated files and data such as OpenAPI specs and JSON fixtures are exempt. A longer file is doing more than one thing: split it by responsibility into one-function files, each with its own test, and keep a test file to its module's own logic. An existing file already over 100 lines is split in the PR that adds to it; a PR that only deletes from one need not. Check with `wc -l` on the PR's changed files before asking for review (Sweetman, 2026-12-02, on MusicNerdAPI#104).
 - **Open-closed.** Add behaviour as a new standalone module that existing code calls, not as a new block inside an existing file. Existing files change by a line or a call, not by growing.
 - **DRY.** Before writing a helper, search `lib/` for one that already does it; reuse or extend it rather than adding a near-copy.
 - **Short docs descriptions.** OpenAPI endpoint descriptions are 1–3 sentences, 4 at most. Say what the endpoint does and what the caller gets back; omit implementation details, column lists and internal mechanics that the schema and examples already show (Sweetman, 2026-10-20).
@@ -277,7 +277,7 @@ On merge, complete the row's board task; once production shows the change, strik
 - [ ] Issue was a real spec; matrix row updated the session the PR opened, and again when it merged.
 - [ ] Docs carry the contract and any trade-off; design record has a dated note if the design moved.
 - [ ] Every unit was **red before green**; new modules one-function-per-file with their test.
-- [ ] No file the PR adds or grows is over 100 lines, tests included (`wc -l`).
+- [ ] No code file the PR adds or grows is over 100 lines, tests included (`wc -l`).
 - [ ] `type-check`, `lint`, `test:ci`, stub-env `build` all green; reported with counts.
 - [ ] Preview confirmed **built from your SHA**; every done-when exercised with real data, both viewports, both themes, the negative case.
 - [ ] Verification comment per SHA with a documented-vs-observed table and **captures**; unexercised paths named.
