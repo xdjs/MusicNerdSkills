@@ -12,7 +12,7 @@
       "name": "musicnerd",
       "source": "./",
       "description": "Music Nerd's team plugin: the skills the team uses to ship and market Music Nerd, plus the Music Nerd MCP server (artists, links and the team board).",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "author": {
         "name": "Music Nerd",
         "url": "https://musicnerd.net"
