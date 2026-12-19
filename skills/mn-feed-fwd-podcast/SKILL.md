@@ -1,6 +1,6 @@
 ---
 name: mn-feed-fwd-podcast
-description: Produce and package FEED//FWD podcast episodes in the approved Music Nerd pilot style. Use for guest research, interview arcs, host and guest briefs, video editing, collage graphics, audio, QC, episode thumbnails/titles/descriptions/tags/chapters/credits, recap coordination, publishing review and handoff. For a standalone written recap, use mn-feed-fwd-recap.
+description: Produce and package FEED//FWD podcast episodes in the approved Music Nerd pilot style. Use for guest research, interview arcs, host and guest briefs, guest email drafts, Riverside guest links, video editing, collage graphics, audio, QC, episode thumbnails/titles/descriptions/tags/chapters/credits, recap coordination, publishing review and handoff. For a standalone written recap, use mn-feed-fwd-recap.
 ---
 
 # FEED//FWD episode workflow
@@ -10,6 +10,8 @@ Match the approved pilot's visual language and editorial restraint, not its gues
 ## Before recording
 
 For guest research, interview questions or a brief, read `references/interview-prep.md` first. Set one question for the episode. Introduce the guest as a person before diving into a project; use recent work to show why the conversation is happening now, not to displace their beginnings. Keep a short guest-facing note separate from the host map and mirror each main beat in its sample questions. An interview is not automatically a product promo.
+
+For guest email drafts, Riverside recording links, or the private preflight, read `references/guest-emails.md`. Prepare the pre-recording brief, release-day links and clips, and post-clip thank-you as separate drafts. Use one verified Riverside Guest link for the draft and calendar; do not send or change an invite just because drafting was requested.
 
 ## Start from the right material
 
