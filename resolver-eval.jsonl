@@ -36,3 +36,4 @@
 {"intent": "Make a short promo for a newly shipped Music Nerd feature", "expected": "mn-marketing", "not": ["mn-feed-fwd-podcast", "mn-feed-fwd-recap"]}
 {"intent": "record Sweetman's decision in the board task thread before you build it", "expected": "mn-board", "not": ["mn-dev"]}
 {"intent": "wrap up the issue on the board: finish its tasks and post that it's closed", "expected": "mn-board", "not": ["mn-dev"]}
+{"intent": "Research a FEED//FWD guest and write the interview arc, host questions and guest brief", "expected": "mn-feed-fwd-podcast", "not": ["mn-marketing", "mn-feed-fwd-recap"]}

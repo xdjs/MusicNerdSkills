@@ -1,11 +1,15 @@
 ---
 name: mn-feed-fwd-podcast
-description: Produce and package FEED//FWD podcast episodes in the approved Music Nerd pilot style. Use for video editing, collage graphics, audio, QC, episode thumbnails/titles/descriptions/tags/chapters/credits, recap coordination, publishing review and handoff. For a standalone written recap, use mn-feed-fwd-recap.
+description: Produce and package FEED//FWD podcast episodes in the approved Music Nerd pilot style. Use for guest research, interview arcs, host and guest briefs, video editing, collage graphics, audio, QC, episode thumbnails/titles/descriptions/tags/chapters/credits, recap coordination, publishing review and handoff. For a standalone written recap, use mn-feed-fwd-recap.
 ---
 
 # FEED//FWD episode workflow
 
 Match the approved pilot's visual language and editorial restraint, not its guest, timestamps, duration or accidental technical limitations. New instructions override the baseline. A local edit request does not authorize uploads, publication, third-party outreach, or permanent deletion.
+
+## Before recording
+
+For guest research, interview questions or a brief, read `references/interview-prep.md` first. Set one question for the episode. Introduce the guest as a person before diving into a project; use recent work to show why the conversation is happening now, not to displace their beginnings. Keep a short guest-facing note separate from the host map and mirror each main beat in its sample questions. An interview is not automatically a product promo.
 
 ## Start from the right material
 
