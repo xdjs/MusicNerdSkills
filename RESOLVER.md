@@ -35,6 +35,7 @@
 
 | Intent | Skill |
 |---|---|
+| research a FEED//FWD guest, find the episode angle, write the interview questions or guest brief | `mn-feed-fwd-podcast` |
 | edit or package a FEED//FWD podcast, match the pilot, fix audio or lower thirds, make episode artwork and description | `mn-feed-fwd-podcast` |
 | write or revise a FEED//FWD session recap or podcast companion article from a recording | `mn-feed-fwd-recap` |
 

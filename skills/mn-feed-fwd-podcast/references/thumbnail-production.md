@@ -49,6 +49,8 @@ Pete likes the photograph fading into black and wants FEED//FWD kept on one line
 
 ## Final pilot handoff (2026-11-11)
 
+Before previewing new art, open the actual accepted v07 image and its editable source; match the approved wide composition, not merely the color palette. Compare source and adaptation side by side at full size and 360px/240px. For a review with an identified portrait, show the real produced art, not a placeholder wireframe. Use a new version; leave the pilot untouched. A square proof is not an approved square template.
+
 The final v07 uses the guest-supplied portrait fading into black, horizontal FEED//FWD wordmark, a short two-line hook, and the official pink glasses-only Music Nerd signature. Pete explicitly preferred subtle glasses over another logo-and-text badge. Preserve that restrained hierarchy; do not replace supplied artwork with a recording frame or a generic/redrawn mark. The final PNG was saved with the episode artwork and used on the unlisted YouTube episode. The older make_cover.py prototype does NOT reproduce this accepted layout; do not present its output as the pilot template. Locate the accepted artwork and editable render source in the episode before adapting it.
 
 Verify the actual image in YouTube Studio and the watch page, not only a local preview. Keep the uploaded file hash and destination in the episode publication record. The pilot's earlier render manifest still says DRAFT-REVIEW; record later approval/publication evidence separately rather than assuming that metadata proves final status.
